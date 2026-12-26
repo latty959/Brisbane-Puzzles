@@ -1,0 +1,63 @@
+/* Styles for Brissie Timeline (the main colours come from style.css) */
+
+/* The event to place. It stays at the top while you scroll. */
+.bt-current {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 5;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  background: var(--primary);
+  color: white;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 40, 120, 0.3);
+}
+.bt-current h2 { font-size: 1.25rem; margin: 0.35rem 0; }
+.bt-count { font-size: 0.9rem; font-weight: bold; }
+.bt-current .message, .bt-current .message.info { color: white; font-size: 0.95rem; margin-top: 0.35rem; }
+
+/* The timeline, with a line down the left */
+.bt-line { position: relative; padding-left: 1.6rem; margin-top: 1.25rem; }
+.bt-line::before {
+  content: "";
+  position: absolute;
+  left: 0.35rem;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  border-radius: 3px;
+  background: var(--primary);
+}
+.bt-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.75rem 1rem;
+  margin: 0.4rem 0;
+  background: white;
+  border: 3px solid var(--primary);
+  border-radius: 12px;
+}
+.bt-card strong { color: var(--primary); font-size: 1.2rem; }
+.bt-card.right { background: #d4f5dc; border-color: #2e9e4f; }
+.bt-card.wrong { background: #fde3e3; border-color: #d9534f; }
+
+/* The gaps you tap */
+.bt-gap {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0.4rem 0;
+  background: #eef3ff;
+  color: var(--primary);
+  border: 2px dashed var(--primary);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.bt-gap:hover { background: #dbe6ff; }
+
+.bt-squares { font-size: 1.3rem; }

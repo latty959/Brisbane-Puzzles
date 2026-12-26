@@ -1,0 +1,96 @@
+/* Styles for the Higher or Lower game (colours come from style.css) */
+
+.hl-status {
+  text-align: center;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+/* Ten progress boxes */
+.hl-track {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 0.35rem;
+  margin-bottom: 1.5rem;
+}
+
+.hl-track span {
+  height: 0.8rem;
+  border-radius: 4px;
+  background: #c5d3f5;
+}
+
+.hl-track .current { background: var(--primary); }
+.hl-track .right { background: #2e9e4f; }
+.hl-track .wrong { background: #d9534f; }
+
+/* The two suburb cards */
+.hl-card {
+  background: white;
+  border: 3px solid var(--primary);
+  border-radius: 16px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.hl-card h2 {
+  color: var(--primary);
+  margin-bottom: 0.4rem;
+}
+
+.hl-card.right { background: #d4f5dc; border-color: #2e9e4f; }
+.hl-card.wrong { background: #fde3e3; border-color: #d9534f; }
+
+.hl-number {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.hl-vs {
+  text-align: center;
+  margin: 0.75rem 0;
+}
+
+.hl-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.hl-buttons button,
+.hl-continue,
+.hl-share {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hl-buttons button:hover,
+.hl-continue:hover,
+.hl-share:hover {
+  background: var(--primary-dark);
+}
+
+.hl-verdict {
+  font-weight: bold;
+  margin: 0.75rem 0;
+}
+
+.hl-squares {
+  font-size: 1.3rem;
+  overflow-wrap: anywhere;
+}
+
+.hl-source {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 1.5rem;
+  color: #5b678a;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Stations | Brisbane Daily Puzzles</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="all-stations.css">
+</head>
+<body>
+  <header class="game-header">
+    <div class="header-links">
+      <a class="back-link" href="index.html">← All games</a>
+      <a class="back-link" href="stats.html?game=all-stations">📊 Stats</a>
+    </div>
+    <h1>🚆 All Stations</h1>
+    <p>Today's line: <strong id="as-line"></strong></p>
+  </header>
+
+  <main class="game">
+    <p class="as-help">Put these stations in order, starting with the one <strong>closest to the city</strong>. Tap two stations to swap them. Some stations in between may be left out.</p>
+
+    <p class="as-end">🏙️ City end</p>
+    <ol class="as-track" id="as-track"></ol>
+    <p class="as-end" id="as-far-end"></p>
+
+    <section id="as-controls">
+      <p class="attempts" id="as-status"></p>
+      <button type="button" class="as-check" id="as-check">Check order</button>
+      <p class="message" id="message" aria-live="polite"></p>
+    </section>
+
+    <div class="as-history" id="as-history"></div>
+    <section class="result" id="as-result" hidden></section>
+    <button type="button" id="as-reset" class="reset-button" hidden>↺ Reset today's puzzle (testing)</button>
+  </main>
+
+  <!-- The order of these matters -->
+  <script src="stats.js"></script>
+  <script src="station-data.js"></script>
+  <script src="all-stations.js"></script>
+</body>
+</html>

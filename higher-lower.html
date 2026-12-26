@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Higher or Lower | Brisbane Daily Puzzles</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="higher-lower.css">
+</head>
+<body>
+  <header class="game-header">
+    <div class="header-links">
+      <a class="back-link" href="index.html">← All games</a>
+      <a class="back-link" href="stats.html?game=higher-lower">📊 Stats</a>
+    </div>
+    <h1>↕️ Higher or Lower</h1>
+    <p>Does the next suburb have more or fewer people?</p>
+  </header>
+
+  <main class="game">
+    <p class="hl-status" id="hl-status"></p>
+    <div class="hl-track" id="hl-track"></div>
+
+    <section id="hl-board">
+      <div class="hl-card">
+        <h2 id="hl-known-name"></h2>
+        <p class="hl-number" id="hl-known-number"></p>
+      </div>
+
+      <p class="hl-vs">compared with</p>
+
+      <div class="hl-card" id="hl-next-card">
+        <h2 id="hl-next-name"></h2>
+        <p class="hl-number" id="hl-next-number"></p>
+        <div class="hl-buttons" id="hl-buttons">
+          <button type="button" id="hl-more">▲ More people</button>
+          <button type="button" id="hl-fewer">▼ Fewer people</button>
+        </div>
+        <p class="hl-verdict" id="hl-verdict" aria-live="polite"></p>
+        <button type="button" class="hl-continue" id="hl-continue" hidden></button>
+      </div>
+    </section>
+
+    <section class="result" id="hl-result" hidden></section>
+    <p class="hl-source">Populations from the ABS 2021 Census.</p>
+    <button type="button" id="hl-reset" class="reset-button" hidden>↺ Reset today's puzzle (testing)</button>
+  </main>
+
+  <!-- The order of these matters -->
+  <script src="stats.js"></script>
+  <script src="puzzles.js"></script>
+  <script src="suburb-sleuth.js"></script>
+  <script src="suburb-data.js"></script>
+  <script src="higher-lower.js"></script>
+</body>
+</html>

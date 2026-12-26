@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suburb Hop | Brisbane Daily Puzzles</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="suburb-hop.css">
+</head>
+<body>
+  <header class="game-header">
+    <div class="header-links">
+      <a class="back-link" href="index.html">← All games</a>
+      <a class="back-link" href="stats.html?game=suburb-hop">📊 Stats</a>
+    </div>
+    <h1>🧭 Suburb Hop</h1>
+    <p>Get from <strong id="hop-from"></strong> to <strong id="hop-to"></strong>.</p>
+  </header>
+
+  <main class="game">
+    <p class="hop-help">Tap or type a suburb that <strong>shares a border</strong> with the one you're in. The letters show where each one is on the map. Suburbs facing each other across the river count too.</p>
+    <svg id="hop-map" role="img" aria-label="Map of your trip"></svg>
+    <p class="hop-key"><span class="key start"></span>Start <span class="key visited"></span>Visited <span class="key current"></span>You <span class="key goal"></span>Finish <span class="key next"></span>Next options</p>
+
+    <section id="guess-area">
+      <p class="attempts" id="hop-status"></p>
+      <form id="guess-form">
+        <input type="text" id="guess-input" placeholder="Hop to..." autocomplete="off" spellcheck="false" aria-label="Next suburb">
+        <button type="submit">Hop</button>
+      </form>
+      <p class="message" id="message" aria-live="polite"></p>
+      <div id="hop-borders-box">
+        <p class="hop-borders-title" id="hop-borders-title"></p>
+        <div class="hop-borders" id="hop-borders"></div>
+      </div>
+    </section>
+
+    <section class="past-guesses" id="hop-trip"></section>
+    <section class="result" id="hop-result" hidden></section>
+    <p class="hop-credit">Suburb borders: Administrative Boundaries © Geoscape Australia, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, simplified.</p>
+    <button type="button" id="hop-reset" class="reset-button" hidden>↺ Reset today's puzzle (testing)</button>
+  </main>
+
+  <!-- The order of these matters -->
+  <script src="stats.js"></script>
+  <script src="hop-data.js"></script>
+  <script src="suburb-hop.js"></script>
+</body>
+</html>

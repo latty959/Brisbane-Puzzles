@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brissie Timeline | Brisbane Daily Puzzles</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="brissie-timeline.css">
+</head>
+<body>
+  <header class="game-header">
+    <div class="header-links">
+      <a class="back-link" href="index.html">← All games</a>
+      <a class="back-link" href="stats.html?game=brissie-timeline">📊 Stats</a>
+    </div>
+    <h1>⏳ Brissie Timeline</h1>
+    <p>When did it happen? Tap where each event belongs.</p>
+  </header>
+
+  <main class="game">
+    <section class="bt-current" id="bt-current">
+      <p class="bt-count" id="bt-count"></p>
+      <h2 id="bt-event"></h2>
+      <p class="message" id="message" aria-live="polite"></p>
+    </section>
+    <section class="result" id="bt-result" hidden></section>
+    <div class="bt-line" id="bt-line"></div>
+    <button type="button" id="bt-reset" class="reset-button" hidden>↺ Reset today's puzzle (testing)</button>
+  </main>
+
+  <!-- The order of these matters -->
+  <script src="stats.js"></script>
+  <script src="timeline-data.js"></script>
+  <script src="brissie-timeline.js"></script>
+</body>
+</html>

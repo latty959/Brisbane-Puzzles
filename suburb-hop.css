@@ -1,0 +1,56 @@
+/* Styles for Suburb Hop (the main colours come from style.css) */
+.hop-help { text-align: center; margin-bottom: 1rem; }
+
+#hop-map {
+  display: block;
+  width: 100%;
+  height: 360px;
+  background: #dfe9fb;
+  border: 3px solid var(--primary);
+  border-radius: 16px;
+}
+
+#hop-map path { fill: white; stroke: #a9bbe3; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#hop-map .next { fill: #fff3c4; stroke: #b88600; }
+#hop-map .visited { fill: #a9c4ff; stroke: var(--primary); }
+#hop-map .answer { fill: #ffe08a; stroke: #b88600; }
+#hop-map .start { fill: #5b8dff; stroke: var(--primary-dark); }
+#hop-map .goal { fill: #2e9e4f; stroke: #1c6b34; }
+#hop-map .current { fill: var(--primary); stroke: var(--primary-dark); stroke-width: 3px; }
+#hop-map text { font-weight: bold; text-anchor: middle; dominant-baseline: central; fill: #1a1a2e; stroke: white; stroke-width: 3px; paint-order: stroke; vector-effect: non-scaling-stroke; }
+
+.hop-key { text-align: center; font-size: 0.85rem; margin: 0.6rem 0 1.25rem; }
+.key { display: inline-block; width: 0.85rem; height: 0.85rem; border-radius: 3px; margin: 0 0.3rem 0 0.7rem; vertical-align: -1px; }
+.key.start { background: #5b8dff; }
+.key.visited { background: #a9c4ff; }
+.key.current { background: var(--primary); }
+.key.goal { background: #2e9e4f; }
+.key.next { background: #fff3c4; border: 1px solid #b88600; }
+
+/* The bordering suburbs to tap */
+.hop-borders-title { font-weight: bold; margin: 0.5rem 0; }
+.hop-borders { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.hop-borders button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.4rem 0.9rem 0.4rem 0.5rem;
+  background: white;
+  color: var(--text);
+  border: 2px solid var(--primary);
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.hop-borders button:hover { background: #e3ecff; }
+.hop-borders button span {
+  min-width: 1.7rem;
+  line-height: 1.7rem;
+  text-align: center;
+  border-radius: 999px;
+  background: #fff3c4;
+}
+
+.hop-credit { text-align: center; font-size: 0.8rem; margin-top: 1.5rem; color: #5b678a; }
